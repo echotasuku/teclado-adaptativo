@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutPrincipal"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="6dp">
+
+    <Button
+        android:id="@+id/btnModo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Modo: TDAH"/>
+
+    <LinearLayout
+        android:id="@+id/linha1"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:id="@+id/btnQ" android:text="Q" style="@style/Key"/>
+        <Button android:id="@+id/btnW" android:text="W" style="@style/Key"/>
+        <Button android:id="@+id/btnE" android:text="E" style="@style/Key"/>
+        <Button android:id="@+id/btnR" android:text="R" style="@style/Key"/>
+        <Button android:id="@+id/btnT" android:text="T" style="@style/Key"/>
+        <Button android:id="@+id/btnY" android:text="Y" style="@style/Key"/>
+        <Button android:id="@+id/btnU" android:text="U" style="@style/Key"/>
+        <Button android:id="@+id/btnI" android:text="I" style="@style/Key"/>
+        <Button android:id="@+id/btnO" android:text="O" style="@style/Key"/>
+        <Button android:id="@+id/btnP" android:text="P" style="@style/Key"/>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/linha2"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:id="@+id/btnA" android:text="A" style="@style/Key"/>
+        <Button android:id="@+id/btnS" android:text="S" style="@style/Key"/>
+        <Button android:id="@+id/btnD" android:text="D" style="@style/Key"/>
+        <Button android:id="@+id/btnF" android:text="F" style="@style/Key"/>
+        <Button android:id="@+id/btnG" android:text="G" style="@style/Key"/>
+        <Button android:id="@+id/btnH" android:text="H" style="@style/Key"/>
+        <Button android:id="@+id/btnJ" android:text="J" style="@style/Key"/>
+        <Button android:id="@+id/btnK" android:text="K" style="@style/Key"/>
+        <Button android:id="@+id/btnL" android:text="L" style="@style/Key"/>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/linha3"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:id="@+id/btnZ" android:text="Z" style="@style/Key"/>
+        <Button android:id="@+id/btnX" android:text="X" style="@style/Key"/>
+        <Button android:id="@+id/btnC" android:text="C" style="@style/Key"/>
+        <Button android:id="@+id/btnV" android:text="V" style="@style/Key"/>
+        <Button android:id="@+id/btnB" android:text="B" style="@style/Key"/>
+        <Button android:id="@+id/btnN" android:text="N" style="@style/Key"/>
+        <Button android:id="@+id/btnM" android:text="M" style="@style/Key"/>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnEspaco"
+            android:text="ESPAÇO"
+            android:layout_width="0dp"
+            android:layout_weight="3"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnApagar"
+            android:text="⌫"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</LinearLayout>
